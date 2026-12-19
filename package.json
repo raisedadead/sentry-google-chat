@@ -36,7 +36,7 @@
   },
   "dependencies": {
     "@hono/node-server": "2.1.11",
-    "@sentry/node": "10.78.0",
+    "@sentry/node": "10.78.1",
     "hono": "4.13.23",
     "pino": "10.4.0",
     "zod": "4.6.7"
